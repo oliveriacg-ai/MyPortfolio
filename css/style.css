@@ -1,0 +1,123 @@
+body {
+    max-width: 900px;
+    margin: auto;
+}
+
+header {
+    background: navy;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+
+nav {
+    background: #34495e;
+    display: flex;
+    justify-content: center;
+}
+
+
+nav a {
+    color: white;
+    padding: 15px;
+    text-decoration: none;
+}
+
+
+nav a:hover {
+    background: #1abc9c;
+}
+
+
+.container {
+    padding: 20px;
+    max-width: 900px;
+    margin: auto;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1)
+}
+
+
+.profile {
+    width: 150px;
+    border-radius: 50%;
+    display: block;
+    margin: 20px auto;
+}
+
+
+.bar {
+    background: white;
+    height: 20px;
+    margin-bottom: 10px;
+}
+
+
+.bar span {
+    display: block;
+    height: 100%;
+    background: mediumaquamarine;
+}
+
+
+.card {
+    padding: 15px;
+    margin: 10px 0;
+    background: white;
+    border-radius: 8px;
+    transition: transform 0.3s, background-color 0.3s;
+}
+
+
+.card:hover {
+    transform: scale(1.03);
+    background: lightgray;
+}
+
+section {
+    width: 80%;
+    margin: 30px auto;
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+}
+
+
+button {
+    background: mediumaquamarine;
+    color: white;
+    padding: 10px;
+    border: none;
+}
+
+
+button:hover {
+    background: mediumaquamarine;
+}
+
+
+footer {
+    background-color: navy;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    position: relative;
+    bottom: 0;
+    width: 100%;
+}
+
+
+@media (max-width: 600px) {
+nav {
+    flex-direction: column;
+}
+}

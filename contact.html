@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Portfolio | Contact</title>
+<link rel="stylesheet" href="css/style.css">
+<script>
+    function sendMessage(){
+        var name = document.getElementById("name").value;
+        var email = document.getElementById("email").value;
+        var message = document.getElementById("message").value;
+
+        if (name === "" || email === "" || message === "") {
+            alert("Please fill in all fields.");
+        } else {
+            alert("Thank you! Your message has been received.");
+            this.reset();
+        }
+    }
+</script>
+</head>
+<body>
+<header><h1>Contact Me</h1></header>
+<nav>
+<a href="index.html">Home</a>
+<a href="skills.html">Skills</a>
+<a href="gallery.html">Lessons</a>
+<a href="contact.html">Contact</a>
+</nav>
+
+
+<main class="container">
+<p>Email: erwin@email.com</p>
+
+
+<form onsubmit="sendMessage()">
+<input type="text" id="name" placeholder="Your Name">
+<input type="email" id="email" placeholder="Your Email">
+<textarea id="message" placeholder="Your Message"></textarea>
+<button type="submit">Send Message</button>
+</form>
+</main>
+
+
+<footer><p>© 2025 Erwin Y. Oliveria Portfolio</p></footer>
+</body>
+</html>
